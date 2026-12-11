@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Spark Switcher 三机直连拓扑</title>
+  <desc id="desc">Windows 笔记本通过专用网线和 SSH 连接主 Spark，主 Spark 使用 ConnectX-7 RoCE 与从 Spark 共同推理。</desc>
+  <defs>
+    <g id="spark">
+      <path d="m-55-28 75-10 37 17-74 14z" fill="#744b5c"/>
+      <path d="m-55-28 38 21v44l-38-20z" fill="#3c2530"/>
+      <path d="m-17-7 74-14v44l-74 14z" fill="#573744"/>
+      <g fill="none" stroke="#aa8490" stroke-width="2">
+        <path d="m-8 4 54-10m-54 17 54-10m-54 18 54-10m-54 18 54-10"/>
+      </g>
+      <circle cx="-34" cy="10" r="3" fill="#8cd9bd"/>
+    </g>
+  </defs>
+  <rect width="1200" height="240" rx="18" fill="#f7f3f1"/>
+  <g stroke="#8b5266" fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M246 98h274"/>
+    <path d="M677 93h270m-270 10h270"/>
+  </g>
+  <g fill="#f7f3f1" stroke="#8b5266" stroke-width="3">
+    <circle cx="246" cy="98" r="5"/><circle cx="520" cy="98" r="5"/>
+  </g>
+  <g transform="translate(162 91)">
+    <rect x="-57" y="-39" width="114" height="76" rx="6" fill="#3c2530"/>
+    <rect x="-50" y="-32" width="100" height="59" rx="2" fill="#f7f3f1"/>
+    <rect x="-43" y="-24" width="17" height="43" rx="2" fill="#573744"/>
+    <rect x="-18" y="-21" width="59" height="8" rx="2" fill="#c49aaa"/>
+    <g stroke="#8b5266" stroke-width="2" fill="none"><rect x="-18" y="-5" width="15" height="17" rx="2"/><rect x="4" y="-5" width="15" height="17" rx="2"/><rect x="26" y="-5" width="15" height="17" rx="2"/></g>
+    <path d="M-57 37H57l14 10q1 4-8 4H-63q-9 0-8-4z" fill="#74545f"/>
+  </g>
+  <use href="#spark" transform="translate(600 95)"/><use href="#spark" transform="translate(1030 95)"/>
+  <g text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+    <g font-size="26" font-weight="600" fill="#82465c"><text x="382" y="75">RJ45 · SSH</text><text x="813" y="70">ConnectX-7 · RoCE</text></g>
+    <g font-size="33" font-weight="700" fill="#33212a"><text x="162" y="194">Windows 笔记本</text><text x="600" y="194">主 Spark</text><text x="1030" y="194">从 Spark</text></g>
+  </g>
+</svg>
